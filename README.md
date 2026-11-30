@@ -2,11 +2,10 @@
 
 Analysis code for:
 
-> Zhu G, Huang Y, Huang Y, Yao X, Yang W. Global, regional, and national
-> burden of liver cancer attributable to hepatitis B, 1990–2023, and
-> projections to 2030 against the WHO elimination benchmark: a systematic
-> analysis based on the Global Burden of Disease Study 2023.
-> *(submitted; citation to be updated upon publication)*
+> Zhu G, Huang Y, Huang Y, Yao X, Yang W. Hepatitis B-attributable liver
+> cancer and the WHO 2030 elimination benchmark: a Global Burden of
+> Disease Study 2023 analysis.
+> *(submitted to Liver International; citation to be updated upon publication)*
 
 This repository contains the full analysis pipeline: data cleaning, EAPC
 estimation, Das Gupta decomposition, age-period-cohort modelling,
