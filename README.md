@@ -1,4 +1,4 @@
-# HBV-attributable liver cancer, 1990–2023, and the WHO 2030 elimination benchmark
+# Hepatitis B-attributable liver cancer and the WHO 2030 elimination benchmark: a Global Burden of Disease Study 2023 analysis
 
 Analysis code for:
 
